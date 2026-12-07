@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+runs/
+logs/
+tests/_scratch/
+data/reports/*.md
+demo-console.log
